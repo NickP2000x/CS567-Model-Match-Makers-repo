@@ -1,10 +1,14 @@
 # Model Matchmakers
 
-A frontend research demonstration for **Human Override in Automatic LLM Routing:
-A User Study**. The study compares automatic model routing with participant
-override of router recommendations during an event-planning task. This prototype
-defaults to simulated router and model behavior and uses synthetic information
-only; it is not ready for real participant data collection.
+The study app for **Human Override in Automatic LLM Routing: A User Study**
+(CS567, Fall 2026). The study compares automatic model routing with participant
+override of router recommendations during an event-planning task.
+
+**Status: data collection is complete.** Twelve participants completed the study in
+November 2026 with real routing: a RouteLLM BERT router (threshold 0.515) chose
+between `gpt-oss:20b-cloud` and `gpt-oss:120b-cloud` served through Ollama. Study
+data is kept outside this repository. Without backend configuration the app still
+runs with simulated router and model behavior and synthetic information.
 
 ## Quickstart: setup, run, calibrate, export
 
@@ -227,7 +231,7 @@ Stop the server with **Ctrl+C**.
 See [Frontend development setup](docs/frontend/development-setup.md) for full prerequisites,
 platform instructions, and troubleshooting.
 
-### Current demonstration
+### Study flow
 
 The frontend supports:
 
