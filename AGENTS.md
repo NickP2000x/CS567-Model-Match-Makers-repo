@@ -2,8 +2,9 @@
 
 ## Scope and workflow
 
-This is a basic **frontend research demonstration** with a minimal mock-mode
-backend scaffold, not the final experiment.
+This repository holds the study app (React frontend, FastAPI backend) used for the
+completed user study. Data collection finished in November 2026; do not change
+study behavior (flow, catalogs, routing, measures) without the owner's approval.
 Read the selected GitHub issue, its dependencies, and relevant code before editing.
 Frontend work uses the nine active tasks in sprint trackers #24–#26; Sprint 3 orders #51 before #22.
 Backend work uses sprint trackers #28–#30 and only the explicitly selected backend
@@ -22,15 +23,12 @@ setup/verification in `docs/backend/` (overview: `docs/backend/README.md`).
 Preserve unrelated work. The repository owner approves PRs and handles merges;
 never approve or merge a PR. Only commit, push, or create a PR when requested.
 
-The frontend prototype remains mock-only: it uses the in-memory service and makes
-no backend calls until the API adapter issue (#39). Backend code is limited to what
-the selected backend issue requires (for example SQLite in #33, sessions in #34);
-it runs in mock mode by default, and real router/model calls require explicit
-server-side configuration in their own issues. There is no deployment,
-authentication or statistical analysis in this phase. #67–#68 explicitly add local
-offline calibration and read-only CSV export; these do not authorize participant
-collection or an analysis pipeline. Use
-synthetic participant information and clearly label simulated router/agent
+Without `VITE_API_BASE_URL` the frontend uses the in-memory mock service; with it,
+the frontend uses the backend. The backend runs in mock mode by default, and real
+router/model calls require server-side configuration in `backend/.env`. There is
+no deployment or authentication. Offline calibration, CSV export and descriptive
+CSV analysis are local tools. Never commit participant data; in tests and examples
+use synthetic participant information and clearly label simulated router/agent
 behavior. Implementation details and verification commands belong in
 `frontend/AGENTS.md` and `backend/AGENTS.md`; keep shared research rules here
 rather than duplicating them.
