@@ -10,6 +10,13 @@ between `gpt-oss:20b-cloud` and `gpt-oss:120b-cloud` served through Ollama. Stud
 data is kept outside this repository. Without backend configuration the app still
 runs with simulated router and model behavior and synthetic information.
 
+## Study status and next steps
+
+The Fall 2026 CS 567 study with 12 participants used consent through the class
+data collection form. Next semester, we will conduct new experiments with new
+tasks and new participants under an IRB protocol. That data will be collected
+separately from the class study data.
+
 ## Quickstart: setup, run, calibrate, export
 
 Run these commands from the **repository root** in WSL2/Ubuntu, native Linux, or
