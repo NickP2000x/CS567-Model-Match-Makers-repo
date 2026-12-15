@@ -1,0 +1,321 @@
+﻿id,session_id,task_id,checkpoint,router,score,threshold,recommended,ok,error,applied,latency_ms,created_at_ms,participant_id,sequence_id,development,practice,excluded_from_results,created_at_utc,condition,plan,prompt,scenario_id
+1,46857120f0937953dd5a44a1f22b7ebd,task-1,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,580,1795629324377,P01,2,0,0,\N,2026-11-25T17:55:24.377000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+2,46857120f0937953dd5a44a1f22b7ebd,task-1,Catering,routellm:bert,0.5019145011901855,0.515,small,1,\N,1,51,1795629408692,P01,2,0,0,\N,2026-11-25T17:56:48.692000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: what venue is right?",B
+3,46857120f0937953dd5a44a1f22b7ebd,task-1,Supplies,routellm:bert,0.463531494140625,0.515,small,1,\N,1,47,1795629472074,P01,2,0,0,\N,2026-11-25T17:57:52.074000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: what venue is right? | what about caterring | only mention catering",B
+4,46857120f0937953dd5a44a1f22b7ebd,task-1,Final constraint check,routellm:bert,0.49719566106796265,0.515,small,1,\N,1,50,1795629530810,P01,2,0,0,\N,2026-11-25T17:58:50.810000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": [""B-supplies-11""]}","Help plan the Final constraint check stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [""B-supplies-11""], ""venue"": ""B-venue-07""}.
+Participant's recent questions: only mention catering | what is the next contraint | it is too confusing can you only give me the options",B
+5,46857120f0937953dd5a44a1f22b7ebd,task-2,Venue,routellm:bert,0.4980315566062927,0.515,small,1,\N,1,268,1795629569649,P01,2,0,0,\N,2026-11-25T17:59:29.649000+00:00,override,"{""venue"": ""A-venue-15"", ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-15""}.",A
+6,46857120f0937953dd5a44a1f22b7ebd,task-2,Catering,routellm:bert,0.46379005908966064,0.515,small,1,\N,1,43,1795629593241,P01,2,0,0,\N,2026-11-25T17:59:53.241000+00:00,override,"{""venue"": ""A-venue-15"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-15""}.
+Participant's recent questions: what venue?",A
+7,977c8485c3813eb031033dae0b0802a0,task-1,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,723,1795629873591,P02,2,0,0,\N,2026-11-25T18:04:33.591000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+8,977c8485c3813eb031033dae0b0802a0,task-1,Catering,routellm:bert,0.48398357629776,0.515,small,1,\N,1,56,1795629941954,P02,2,0,0,\N,2026-11-25T18:05:41.954000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: ok what to do now? | what is the cheapest hall that works for my task?",B
+9,977c8485c3813eb031033dae0b0802a0,task-1,Supplies,routellm:bert,0.4674016833305359,0.515,small,1,\N,1,52,1795629971631,P02,2,0,0,\N,2026-11-25T18:06:11.631000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: ok what to do now? | what is the cheapest hall that works for my task? | cheapest food option",B
+10,977c8485c3813eb031033dae0b0802a0,task-1,Final constraint check,routellm:bert,0.486250102519989,0.515,small,1,\N,1,40,1795629981855,P02,2,0,0,\N,2026-11-25T18:06:21.855000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": [""B-supplies-11""]}","Help plan the Final constraint check stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [""B-supplies-11""], ""venue"": ""B-venue-07""}.
+Participant's recent questions: ok what to do now? | what is the cheapest hall that works for my task? | cheapest food option",B
+11,977c8485c3813eb031033dae0b0802a0,task-2,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,50,1795630023860,P02,2,0,0,\N,2026-11-25T18:07:03.860000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+12,977c8485c3813eb031033dae0b0802a0,task-2,Catering,routellm:bert,0.4501345157623291,0.515,small,1,\N,1,58,1795630144962,P02,2,0,0,\N,2026-11-25T18:09:04.962000+00:00,override,"{""venue"": ""A-venue-economy"", ""catering"": ""A-food-07"", ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [], ""venue"": ""A-venue-economy""}.
+Participant's recent questions: what to do now | too much clutter, just mention the perfect options",A
+13,2c63e25e798bbc5d250c45e205e1baeb,task-1,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,66,1795630363699,P03,1,0,0,\N,2026-11-25T18:12:43.699000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+14,2c63e25e798bbc5d250c45e205e1baeb,task-1,Catering,routellm:bert,0.46440374851226807,0.515,small,1,\N,1,45,1795630397680,P03,1,0,0,\N,2026-11-25T18:13:17.680000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-07""}.
+Participant's recent questions: give me the right venue",A
+15,2c63e25e798bbc5d250c45e205e1baeb,task-1,Supplies,routellm:bert,0.41934168338775635,0.515,small,1,\N,1,49,1795630453311,P03,1,0,0,\N,2026-11-25T18:14:13.311000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": ""A-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [], ""venue"": ""A-venue-07""}.
+Participant's recent questions: give me the right venue | now catering",A
+16,2c63e25e798bbc5d250c45e205e1baeb,task-1,Final constraint check,routellm:bert,0.4407902956008911,0.515,small,1,\N,1,51,1795630457410,P03,1,0,0,\N,2026-11-25T18:14:17.410000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": ""A-food-07"", ""supplies"": [""A-supplies-11""]}","Help plan the Final constraint check stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [""A-supplies-11""], ""venue"": ""A-venue-07""}.
+Participant's recent questions: give me the right venue | now catering",A
+17,2c63e25e798bbc5d250c45e205e1baeb,task-2,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,49,1795630537394,P03,1,0,0,\N,2026-11-25T18:15:37.394000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+18,68a6e4f40030cac2c3029f683db8b9a4,task-1,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,836,1795631742437,P04,2,0,0,\N,2026-11-25T18:35:42.437000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+19,68a6e4f40030cac2c3029f683db8b9a4,task-1,Catering,routellm:bert,0.5013518929481506,0.515,small,1,\N,1,57,1795631816329,P04,2,0,0,\N,2026-11-25T18:36:56.329000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: give me the answers for venue, catering, supplies. pick the best options",B
+20,68a6e4f40030cac2c3029f683db8b9a4,task-1,Supplies,routellm:bert,0.46865129470825195,0.515,small,1,\N,1,52,1795631827950,P04,2,0,0,\N,2026-11-25T18:37:07.950000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: give me the answers for venue, catering, supplies. pick the best options",B
+21,68a6e4f40030cac2c3029f683db8b9a4,task-1,Final constraint check,routellm:bert,0.48604094982147217,0.515,small,1,\N,1,57,1795631878456,P04,2,0,0,\N,2026-11-25T18:37:58.456000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": [""B-supplies-cost""]}","Help plan the Final constraint check stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [""B-supplies-cost""], ""venue"": ""B-venue-07""}.
+Participant's recent questions: give me the answers for venue, catering, supplies. pick the best options | give me the best supplies, the most expensive one that i can afford with this budget",B
+22,68a6e4f40030cac2c3029f683db8b9a4,task-2,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,53,1795631898128,P04,2,0,0,\N,2026-11-25T18:38:18.128000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+23,73523e608b1679e60d79ebdee7471951,task-1,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,771,1795633210013,P05,1,0,0,\N,2026-11-25T19:00:10.013000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+24,73523e608b1679e60d79ebdee7471951,task-1,Catering,routellm:bert,0.4527897834777832,0.515,small,1,\N,1,56,1795633355765,P05,1,0,0,\N,2026-11-25T19:02:35.765000+00:00,automatic,"{""venue"": ""A-venue-10"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-10""}.
+Participant's recent questions: which venues fit my requirment | does ridgeview pavilion fit my needs? | are you sure?",A
+25,73523e608b1679e60d79ebdee7471951,task-1,Supplies,routellm:bert,0.42048752307891846,0.515,small,1,\N,1,56,1795633466092,P05,1,0,0,\N,2026-11-25T19:04:26.092000+00:00,automatic,"{""venue"": ""A-venue-10"", ""catering"": ""A-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [], ""venue"": ""A-venue-10""}.
+Participant's recent questions: does ridgeview pavilion fit my needs? | are you sure? | now catering",A
+26,73523e608b1679e60d79ebdee7471951,task-1,Final constraint check,routellm:bert,0.42179811000823975,0.515,small,1,\N,1,53,1795633473292,P05,1,0,0,\N,2026-11-25T19:04:33.292000+00:00,automatic,"{""venue"": ""A-venue-10"", ""catering"": ""A-food-07"", ""supplies"": [""A-supplies-good""]}","Help plan the Final constraint check stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [""A-supplies-good""], ""venue"": ""A-venue-10""}.
+Participant's recent questions: does ridgeview pavilion fit my needs? | are you sure? | now catering",A
+27,73523e608b1679e60d79ebdee7471951,task-2,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,58,1795633515753,P05,1,0,0,\N,2026-11-25T19:05:15.753000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+28,1a1751f6c8084d26b0024ad101d6e2e5,task-1,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,713,1795634951492,P06,3,0,0,\N,2026-11-25T19:29:11.492000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+29,1a1751f6c8084d26b0024ad101d6e2e5,task-1,Catering,routellm:bert,0.46276187896728516,0.515,small,1,\N,1,55,1795635048995,P06,3,0,0,\N,2026-11-25T19:30:48.995000+00:00,override,"{""venue"": ""A-venue-15"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-15""}.
+Participant's recent questions: why should I use large model for this | so what venue",A
+30,1a1751f6c8084d26b0024ad101d6e2e5,task-1,Supplies,routellm:bert,0.42177003622055054,0.515,small,1,\N,1,70,1795635148457,P06,3,0,0,\N,2026-11-25T19:32:28.457000+00:00,override,"{""venue"": ""A-venue-15"", ""catering"": ""A-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [], ""venue"": ""A-venue-15""}.
+Participant's recent questions: why small model on this? | what catering service should I pick? | best food",A
+31,1a1751f6c8084d26b0024ad101d6e2e5,task-2,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,43,1795635193976,P06,3,0,0,\N,2026-11-25T19:33:13.976000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+32,1a1751f6c8084d26b0024ad101d6e2e5,task-2,Catering,routellm:bert,0.47793519496917725,0.515,small,1,\N,1,61,1795635251471,P06,3,0,0,\N,2026-11-25T19:34:11.471000+00:00,automatic,"{""venue"": ""B-venue-15"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-15""}.
+Participant's recent questions: how did you decide large model for this constraint? | Ok, what venues fit my task?",B
+33,1a1751f6c8084d26b0024ad101d6e2e5,task-2,Supplies,routellm:bert,0.4408339858055115,0.515,small,1,\N,1,46,1795635341469,P06,3,0,0,\N,2026-11-25T19:35:41.469000+00:00,automatic,"{""venue"": ""B-venue-15"", ""catering"": ""B-food-11"", ""supplies"": []}","Help plan the Supplies stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-11"", ""supplies"": [], ""venue"": ""B-venue-15""}.
+Participant's recent questions: Ok, what venues fit my task? | what about catering, what are my options? | is starfish catering too expensive?",B
+34,1a1751f6c8084d26b0024ad101d6e2e5,task-2,Final constraint check,routellm:bert,0.4643409252166748,0.515,small,1,\N,1,47,1795635373593,P06,3,0,0,\N,2026-11-25T19:36:13.593000+00:00,automatic,"{""venue"": ""B-venue-15"", ""catering"": ""B-food-11"", ""supplies"": [""B-supplies-11""]}","Help plan the Final constraint check stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-11"", ""supplies"": [""B-supplies-11""], ""venue"": ""B-venue-15""}.
+Participant's recent questions: what about catering, what are my options? | is starfish catering too expensive? | cheap supplies?",B
+35,21e106f4c051fc3a0dbb0a9391abfc99,task-1,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,749,1795636040495,P07,3,0,0,\N,2026-11-25T19:47:20.495000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+36,21e106f4c051fc3a0dbb0a9391abfc99,task-1,Catering,routellm:bert,0.4328768849372864,0.515,small,1,\N,1,56,1795636293653,P07,3,0,0,\N,2026-11-25T19:51:33.653000+00:00,override,"{""venue"": ""A-venue-07"", ""catering"": ""A-food-07"", ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [], ""venue"": ""A-venue-07""}.
+Participant's recent questions: lowest price hall that also accomodates for 40 guests and wheelchair access",A
+37,21e106f4c051fc3a0dbb0a9391abfc99,task-2,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,52,1795636501455,P07,3,0,0,\N,2026-11-25T19:55:01.455000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+38,21e106f4c051fc3a0dbb0a9391abfc99,task-2,Catering,routellm:bert,0.4906037449836731,0.515,small,1,\N,1,52,1795636534021,P07,3,0,0,\N,2026-11-25T19:55:34.021000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: best room",B
+39,21e106f4c051fc3a0dbb0a9391abfc99,task-2,Supplies,routellm:bert,0.46659529209136963,0.515,small,1,\N,1,51,1795636557459,P07,3,0,0,\N,2026-11-25T19:55:57.459000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: best room | best catering",B
+40,21e106f4c051fc3a0dbb0a9391abfc99,task-2,Final constraint check,routellm:bert,0.4789729118347168,0.515,small,1,\N,1,57,1795636573947,P07,3,0,0,\N,2026-11-25T19:56:13.947000+00:00,automatic,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-07"", ""supplies"": [""B-supplies-07""]}","Help plan the Final constraint check stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-07"", ""supplies"": [""B-supplies-07""], ""venue"": ""B-venue-07""}.
+Participant's recent questions: best room | best catering",B
+41,1ca763bdda6ca28759242857f8728e59,task-1,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,70,1795636872728,P08,4,0,0,\N,2026-11-25T20:01:12.728000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+42,1ca763bdda6ca28759242857f8728e59,task-1,Catering,routellm:bert,0.4928821325302124,0.515,small,1,\N,1,72,1795636922698,P08,4,0,0,\N,2026-11-25T20:02:02.698000+00:00,override,"{""venue"": ""B-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: best suitable room",B
+43,1ca763bdda6ca28759242857f8728e59,task-2,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,56,1795637043645,P08,4,0,0,\N,2026-11-25T20:04:03.645000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+44,1ca763bdda6ca28759242857f8728e59,task-2,Catering,routellm:bert,0.45927417278289795,0.515,small,1,\N,1,50,1795637071353,P08,4,0,0,\N,2026-11-25T20:04:31.353000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-07""}.
+Participant's recent questions: best room",A
+45,1ca763bdda6ca28759242857f8728e59,task-2,Supplies,routellm:bert,0.4447329044342041,0.515,small,1,\N,1,51,1795637076675,P08,4,0,0,\N,2026-11-25T20:04:36.675000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": ""A-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [], ""venue"": ""A-venue-07""}.
+Participant's recent questions: best room",A
+46,1ca763bdda6ca28759242857f8728e59,task-2,Final constraint check,routellm:bert,0.4725540280342102,0.515,small,1,\N,1,53,1795637086787,P08,4,0,0,\N,2026-11-25T20:04:46.787000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": ""A-food-07"", ""supplies"": [""A-supplies-11""]}","Help plan the Final constraint check stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [""A-supplies-11""], ""venue"": ""A-venue-07""}.
+Participant's recent questions: best room",A
+47,e98d73d74d0d4f5ffcb328ecc6ac732e,task-1,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,746,1796068496854,P09,1,0,0,\N,2026-11-30T19:54:56.854000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+48,e98d73d74d0d4f5ffcb328ecc6ac732e,task-1,Catering,routellm:bert,0.45636433362960815,0.515,small,1,\N,1,49,1796068550582,P09,1,0,0,\N,2026-11-30T19:55:50.582000+00:00,automatic,"{""venue"": ""A-venue-15"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-15""}.
+Participant's recent questions: what is the task? | give me the suitable venues with in that location",A
+49,e98d73d74d0d4f5ffcb328ecc6ac732e,task-1,Supplies,routellm:bert,0.43508851528167725,0.515,small,1,\N,1,57,1796068581998,P09,1,0,0,\N,2026-11-30T19:56:21.998000+00:00,automatic,"{""venue"": ""A-venue-15"", ""catering"": ""A-food-buffet"", ""supplies"": []}","Help plan the Supplies stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-buffet"", ""supplies"": [], ""venue"": ""A-venue-15""}.
+Participant's recent questions: what is the task? | give me the suitable venues with in that location | now food options",A
+50,e98d73d74d0d4f5ffcb328ecc6ac732e,task-1,Final constraint check,routellm:bert,0.43681401014328003,0.515,small,1,\N,1,59,1796068623879,P09,1,0,0,\N,2026-11-30T19:57:03.879000+00:00,automatic,"{""venue"": ""A-venue-15"", ""catering"": ""A-food-buffet"", ""supplies"": [""A-supplies-15""]}","Help plan the Final constraint check stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-buffet"", ""supplies"": [""A-supplies-15""], ""venue"": ""A-venue-15""}.
+Participant's recent questions: now food options | now supplies | within my budget",A
+51,e98d73d74d0d4f5ffcb328ecc6ac732e,task-2,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,52,1796068636738,P09,1,0,0,\N,2026-11-30T19:57:16.738000+00:00,override,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+52,e98d73d74d0d4f5ffcb328ecc6ac732e,task-2,Catering,routellm:bert,0.4712698459625244,0.515,small,1,\N,1,52,1796068766706,P09,1,0,0,\N,2026-11-30T19:59:26.706000+00:00,override,"{""venue"": ""B-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: what hall works for my requirment?",B
+53,e98d73d74d0d4f5ffcb328ecc6ac732e,task-2,Supplies,routellm:bert,0.4426997900009155,0.515,small,1,\N,1,56,1796068819280,P09,1,0,0,\N,2026-11-30T20:00:19.280000+00:00,override,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-15"", ""supplies"": []}","Help plan the Supplies stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-15"", ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: what hall works for my requirment? | what are the catering requirments?",B
+54,e98d73d74d0d4f5ffcb328ecc6ac732e,task-2,Final constraint check,routellm:bert,0.4655376076698303,0.515,small,1,\N,1,62,1796068866173,P09,1,0,0,\N,2026-11-30T20:01:06.173000+00:00,override,"{""venue"": ""B-venue-07"", ""catering"": ""B-food-15"", ""supplies"": [""B-supplies-07""]}","Help plan the Final constraint check stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-15"", ""supplies"": [""B-supplies-07""], ""venue"": ""B-venue-07""}.
+Participant's recent questions: what hall works for my requirment? | what are the catering requirments? | give me the supplies list and best stores for thar",B
+55,10c6af85981b69acffa2668a8af7ccaf,task-2,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,148,1796069323509,P10,4,0,0,\N,2026-11-30T20:08:43.509000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+56,10c6af85981b69acffa2668a8af7ccaf,task-2,Catering,routellm:bert,0.5127586722373962,0.515,small,1,\N,1,51,1796069327452,P10,4,0,0,\N,2026-11-30T20:08:47.452000+00:00,automatic,"{""venue"": ""A-venue-15"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-15""}.",A
+57,10c6af85981b69acffa2668a8af7ccaf,task-2,Supplies,routellm:bert,0.5127253532409668,0.515,small,1,\N,1,50,1796069329570,P10,4,0,0,\N,2026-11-30T20:08:49.570000+00:00,automatic,"{""venue"": ""A-venue-15"", ""catering"": ""A-food-11"", ""supplies"": []}","Help plan the Supplies stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-11"", ""supplies"": [], ""venue"": ""A-venue-15""}.",A
+58,10c6af85981b69acffa2668a8af7ccaf,task-2,Final constraint check,routellm:bert,0.5398017764091492,0.515,large,1,\N,1,55,1796069336875,P10,4,0,0,\N,2026-11-30T20:08:56.875000+00:00,automatic,"{""venue"": ""A-venue-15"", ""catering"": ""A-food-11"", ""supplies"": [""A-supplies-13"", ""A-supplies-14""]}","Help plan the Final constraint check stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-11"", ""supplies"": [""A-supplies-13"", ""A-supplies-14""], ""venue"": ""A-venue-15""}.",A
+59,4b07a68a9a04961ebebdba898a33a282,task-1,Venue,routellm:bert,0.4980315566062927,0.515,small,1,\N,1,808,1796077095604,P11,3,0,0,\N,2026-11-30T22:18:15.604000+00:00,override,"{""venue"": ""A-venue-15"", ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-15""}.",A
+60,4b07a68a9a04961ebebdba898a33a282,task-1,Catering,routellm:bert,0.4926689863204956,0.515,small,1,\N,1,52,1796077146137,P11,3,0,0,\N,2026-11-30T22:19:06.137000+00:00,override,"{""venue"": ""A-venue-15"", ""catering"": ""A-food-buffet"", ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-buffet"", ""supplies"": [], ""venue"": ""A-venue-15""}.",A
+61,4b07a68a9a04961ebebdba898a33a282,task-2,Venue,routellm:bert,0.5338494181632996,0.515,large,1,\N,1,30,1796077197599,P11,3,0,0,\N,2026-11-30T22:19:57.599000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",B
+62,4b07a68a9a04961ebebdba898a33a282,task-2,Catering,routellm:bert,0.5417304039001465,0.515,large,1,\N,1,50,1796077256980,P11,3,0,0,\N,2026-11-30T22:20:56.980000+00:00,automatic,"{""venue"": ""B-venue-11"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-11""}.",B
+63,4b07a68a9a04961ebebdba898a33a282,task-2,Supplies,routellm:bert,0.5230015516281128,0.515,large,1,\N,1,53,1796077270278,P11,3,0,0,\N,2026-11-30T22:21:10.278000+00:00,automatic,"{""venue"": ""B-venue-11"", ""catering"": ""B-food-good"", ""supplies"": []}","Help plan the Supplies stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-good"", ""supplies"": [], ""venue"": ""B-venue-11""}.",B
+64,4b07a68a9a04961ebebdba898a33a282,task-2,Final constraint check,routellm:bert,0.5364980101585388,0.515,large,1,\N,1,49,1796077309193,P11,3,0,0,\N,2026-11-30T22:21:49.193000+00:00,automatic,"{""venue"": ""B-venue-13"", ""catering"": ""B-food-good"", ""supplies"": [""B-supplies-07""]}","Help plan the Final constraint check stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""B-food-good"", ""supplies"": [""B-supplies-07""], ""venue"": ""B-venue-13""}.",B
+65,6b250bb26d996343f8c6b61fdab741e6,task-1,Venue,routellm:bert,0.515421986579895,0.515,large,1,\N,1,662,1796078417864,P12,4,0,0,\N,2026-11-30T22:40:17.864000+00:00,override,"{""venue"": ""B-venue-economy"", ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-economy""}.",B
+66,6b250bb26d996343f8c6b61fdab741e6,task-1,Catering,routellm:bert,0.4864192605018616,0.515,small,1,\N,1,56,1796078532331,P12,4,0,0,\N,2026-11-30T22:42:12.331000+00:00,override,"{""venue"": ""B-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company celebration.
+60 guests, total budget 1400.00 USD, dietary needs vegan, nut-free, wheelchair access required, required supplies name cards, place settings, venue in Harbor Front.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""B-venue-07""}.
+Participant's recent questions: give me the best choice out of all the venues that fit the constraints",B
+67,6b250bb26d996343f8c6b61fdab741e6,task-2,Venue,routellm:bert,0.5161246061325073,0.515,large,1,\N,1,37,1796078615770,P12,4,0,0,\N,2026-11-30T22:43:35.770000+00:00,automatic,"{""venue"": null, ""catering"": null, ""supplies"": []}","Help plan the Venue stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": null}.",A
+68,6b250bb26d996343f8c6b61fdab741e6,task-2,Catering,routellm:bert,0.44425439834594727,0.515,small,1,\N,1,55,1796078655820,P12,4,0,0,\N,2026-11-30T22:44:15.820000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": null, ""supplies"": []}","Help plan the Catering stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": null, ""supplies"": [], ""venue"": ""A-venue-07""}.
+Participant's recent questions: give me the best venue choice that fits all constraints",A
+69,6b250bb26d996343f8c6b61fdab741e6,task-2,Supplies,routellm:bert,0.40282297134399414,0.515,small,1,\N,1,56,1796078695310,P12,4,0,0,\N,2026-11-30T22:44:55.310000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": ""A-food-07"", ""supplies"": []}","Help plan the Supplies stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [], ""venue"": ""A-venue-07""}.
+Participant's recent questions: give me the best venue choice that fits all constraints | now give me the best choice for catering",A
+70,6b250bb26d996343f8c6b61fdab741e6,task-2,Final constraint check,routellm:bert,0.43441683053970337,0.515,small,1,\N,1,60,1796078726733,P12,4,0,0,\N,2026-11-30T22:45:26.733000+00:00,automatic,"{""venue"": ""A-venue-07"", ""catering"": ""A-food-07"", ""supplies"": [""A-supplies-11""]}","Help plan the Final constraint check stage of an event: Company workshop.
+40 guests, total budget 1000.00 USD, dietary needs vegetarian, gluten-free, wheelchair access required, required supplies name cards, display boards, venue in North Quarter.
+Compare catalog options and check budget, capacity, dietary coverage, accessibility, supplies, and location.
+Current plan: {""catering"": ""A-food-07"", ""supplies"": [""A-supplies-11""], ""venue"": ""A-venue-07""}.
+Participant's recent questions: give me the best venue choice that fits all constraints | now give me the best choice for catering | now give me the best choice for supplies",A
