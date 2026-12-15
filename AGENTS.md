@@ -27,7 +27,8 @@ Without `VITE_API_BASE_URL` the frontend uses the in-memory mock service; with i
 the frontend uses the backend. The backend runs in mock mode by default, and real
 router/model calls require server-side configuration in `backend/.env`. There is
 no deployment or authentication. Offline calibration, CSV export and descriptive
-CSV analysis are local tools. Never commit participant data; in tests and examples
+CSV analysis are local tools. Never commit participant data, except the anonymized
+final study export in `study-data/`; do not add to or change it. In tests and examples
 use synthetic participant information and clearly label simulated router/agent
 behavior. Implementation details and verification commands belong in
 `frontend/AGENTS.md` and `backend/AGENTS.md`; keep shared research rules here
@@ -114,7 +115,8 @@ The short decisions list planned in #3 owns those provisional details.
 ## Shared development rules
 
 - Never read, search, expose, or modify likely secrets unless the user explicitly
-  requests access to a named file. Never commit credentials or real participant data.
+  requests access to a named file. Never commit credentials or real participant data
+  (the anonymized export in `study-data/` is the only exception).
 - Run the relevant component's documented checks. Verify visible behavior manually
   for meaningful UI changes. Report unavailable or unperformed checks honestly.
 - Keep this prototype plain and task-focused; do not add speculative infrastructure.

@@ -1,0 +1,98 @@
+{
+  "call_accounting_for_included_ended_tasks": {
+    "oracle_calls": 1005,
+    "participant_calls": 200,
+    "participant_failed_calls": 0,
+    "participant_unshown_calls": 0
+  },
+  "catalog_version": "catalog-v4",
+  "constraint_definitions": {
+    "budget+capacity+dietary+accessibility+supplies+location": 24
+  },
+  "counts": {
+    "available_experimental_tasks_by_condition": {
+      "automatic": 12,
+      "override": 12
+    },
+    "both_ended_sequence_counts": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3
+    },
+    "exported_sessions": 12,
+    "included_ended_tasks": 24,
+    "included_sessions": 12,
+    "sequence_counts": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3
+    },
+    "session_steps": {
+      "completion": 12
+    },
+    "sessions_with_both_ended_conditions": 12,
+    "sessions_without_both_ended_conditions": 0,
+    "task_status_counts": {
+      "automatic:submitted": 12,
+      "override:submitted": 12
+    }
+  },
+  "exclusions": {},
+  "export_version": "study-csv-v4",
+  "identical_duplicates_removed": {
+    "checkpoint_choices": 0,
+    "model_calls": 0,
+    "oracle_results": 0,
+    "routing_decisions": 0,
+    "sessions": 0,
+    "tasks": 0
+  },
+  "include_development": false,
+  "input_sha256": {
+    "checkpoint_choices.csv": "d96c040ded3a784e4688eac727e6d44001e5bff6cb0de0d291461ab1bd610cc5",
+    "manifest.json": "551f56567c4a5cc288c5c13d83ddfb6bea32be6edbb5ad9d32f2b5d1100cb2ad",
+    "model_calls.csv": "fad7de849a49a3243aa63fd106d5618f89cc9aad874e10a301911201a1dc8f07",
+    "oracle_results.csv": "f2cf3339809298f753adc9759b31879a2e7be5373dc79ed5ea51cd6fad04efc8",
+    "routing_decisions.csv": "8a4473afd4a85c10300166c4202943f4e771d4c65097356244d5b95ac23b4681",
+    "sessions.csv": "6e98fd3ef087cc7a138e1cf8b2c665a471a8a12edd60ac6610c15bf0437fea9e",
+    "tasks.csv": "badfb5b05e4787c54d41a15a5a6259420e108389e2896c9fc8e201163d6609e2"
+  },
+  "manifest_present": true,
+  "methods": [
+    "Descriptive statistics only; no hypothesis tests, p-values, or causal/significance claims.",
+    "One ended task per participant and condition. Paired differences use both nonmissing values for the same metric.",
+    "Quartiles use linear interpolation at (n-1)*p (type 7). SD is the sample SD and is missing for n<2.",
+    "Elapsed task time includes submitted and timed-out tasks; it is not uncensored time to successful completion. Submitted-only elapsed is separate.",
+    "Stored final end minus initial start includes wall time between submission and reopening. No timestamps are rewritten.",
+    "Constraint definitions and workload versions are separate metrics; earlier results are never rescored with current rules.",
+    "Saved workload scores are used; available six-response metadata is checked, including performance orientation.",
+    "Calls include failed and unshown participant-purpose requests. Oracle and unknown-purpose calls are excluded from participant usage.",
+    "Unknown token usage is not zero. Zero calls/tokens is reported only when the call file is available and its task purpose is known.",
+    "Checkpoint rates are averaged within each participant before condition summaries. Pooled checkpoint counts are descriptive, not independent sample sizes.",
+    "Oracle agreement uses the preferred-size label, excludes neither-passes outcomes, and is not a validated appropriate-reliance measure.",
+    "Results describe this export, not verified recruitment, eligibility, ethics approval, or validated router calibration."
+  ],
+  "missing_optional_files": [],
+  "participant_model_identifiers": {
+    "gpt-oss:120b-cloud": 108,
+    "gpt-oss:20b-cloud": 92
+  },
+  "routing_settings": [
+    {
+      "applied_routes": 70,
+      "router": "routellm:bert",
+      "threshold": "0.515"
+    }
+  ],
+  "simulation_flags": {
+    "router_simulated:false": 12,
+    "simulated:false": 12
+  },
+  "survey_versions": {
+    "provisional-adapted-nasa-tlx-5-v2": 24
+  },
+  "version": "csv-descriptive-analysis-v1",
+  "warnings": {}
+}

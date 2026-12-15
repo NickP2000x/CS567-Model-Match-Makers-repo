@@ -1,0 +1,32 @@
+﻿session_id,task_id,position,item_id,item_name,participant_id,sequence_id,development,practice,excluded_from_results
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,0,A-venue-15,Oakmont Loft,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,1,A-venue-09,Northgate Loft,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,2,A-venue-12,Stonebridge Centre,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,3,A-venue-access,Maple Suite,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,4,A-venue-14,Westfield Room,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,5,A-venue-10,Ridgeview Pavilion,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,6,A-venue-13,Hillcrest Hall,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,7,A-venue-capacity,Birch Meeting Room,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,8,A-venue-11,Brookside Suite,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,9,A-venue-premium,Juniper Centre,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,10,A-venue-near-capacity,Elm Meeting House,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,11,A-venue-07,Summit Hall,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,12,A-food-partial,Copper Lunch Co.,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,13,A-food-11,Brookside Catering,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,14,A-food-07,Summit Table,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,15,A-supplies-07,Summit Welcome Set,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-2,0,B-venue-07,Anchor Hall,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-2,1,B-supplies-07,Anchor Welcome Set,P07,3,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-1,0,B-venue-07,Anchor Hall,P08,4,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-1,1,B-food-07,Anchor Table,P08,4,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-1,2,B-supplies-bundle,Celebration Host Bundle,P08,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,0,B-venue-08,Sandbar Room,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,1,B-venue-access,Seabreeze Suite,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,2,B-venue-15,Compass Loft,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,3,B-venue-good,Harbor Events Hall,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,4,B-venue-economy,Marina Community Hall,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,5,B-venue-07,Anchor Hall,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,6,B-supplies-07,Anchor Welcome Set,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-2,0,A-venue-07,Summit Hall,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-2,1,A-food-07,Summit Table,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-2,2,A-supplies-11,Brookside Desk Set,P12,4,0,0,0

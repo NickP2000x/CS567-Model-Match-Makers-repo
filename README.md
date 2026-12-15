@@ -6,8 +6,8 @@ override of router recommendations during an event-planning task.
 
 **Status: data collection is complete.** Twelve participants completed the study in
 November 2026 with real routing: a RouteLLM BERT router (threshold 0.515) chose
-between `gpt-oss:20b-cloud` and `gpt-oss:120b-cloud` served through Ollama. Study
-data is kept outside this repository. Without backend configuration the app still
+between `gpt-oss:20b-cloud` and `gpt-oss:120b-cloud` served through Ollama. The
+anonymized study data is in [`study-data/`](study-data/). Without backend configuration the app still
 runs with simulated router and model behavior and synthetic information.
 
 ## Study status and next steps
@@ -133,7 +133,21 @@ use the documented Python commands directly.
 library, so nothing needs to be installed, and it does not start the app or call models.
 
 The paper's analysis is descriptive (medians, IQRs, counts and paired
-Override-minus-Automatic differences); no hypothesis tests were run. To reproduce it:
+Override-minus-Automatic differences); no hypothesis tests were run.
+
+**From the included data (quickest).** The anonymized study data, with oracle results,
+is in [`study-data/`](study-data/). From the repository root:
+
+```bash
+python3 scripts/analyze_csv.py --input study-data
+```
+
+Results go to `backend/data/analysis/analysis-<timestamp>/` (ignored by Git); add
+`--output /absolute/path` to put them elsewhere. The outputs of the run used in the
+paper are committed in [`analysis-results/`](analysis-results/) for comparison.
+
+**From a study database.** To rebuild the export yourself, for example after running
+new sessions:
 
 1. **Run the offline oracle** (only when starting from a database that has no oracle
    results yet; it calls both models in experiment mode). From `backend/`:
@@ -168,7 +182,7 @@ Each run writes a new `analysis-<timestamp>/` folder:
 | `results_summary.md` | All results in text form, with the analysis method |
 | `data_quality_report.json` | Included sessions, sequence balance, settings and source-file hashes |
 
-On the final study export (12 participants) the results match the paper: for example,
+On `study-data/` (12 participants) the results match the paper: for example,
 median completion time 114.43 s Automatic vs 200.76 s Override, and median workload
 0.00 vs 6.25. See the [CSV analysis guide](docs/backend/csv-analysis.md) for inclusion
 rules, missing-data handling and limitations.
@@ -432,6 +446,15 @@ for component boundaries.
   the analysis script also leaves out development sessions unless told otherwise.
 - **The shell scripts do not run in native Windows PowerShell.** Use the Python
   commands in [RUNNING.md](RUNNING.md) there.
+
+## Use of AI in the code
+
+We used AI tools, including Claude, to build the minimum viable product of the
+experiment's user interface, improve grammar and clarity, help locate related work,
+identify weaknesses in our drafts, and help draft the Limitations and Future Work
+sections. We reviewed and tested all AI-generated code, reviewed and revised all
+AI-assisted text, and checked every citation and reported value against our study
+data and the original sources.
 
 ## Research references
 

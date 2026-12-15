@@ -1,0 +1,19 @@
+﻿metric,unit,direction,n,mean,sd,median,q1,q3,minimum,maximum
+all_met:budget+capacity+dietary+accessibility+supplies+location,proportion of ended tasks,override minus automatic,12,0,0.0,0.0,0.0,0.0,0,0
+constraints_satisfied:budget+capacity+dietary+accessibility+supplies+location,constraints out of 6,override minus automatic,12,0,0.0,0.0,0.0,0.0,0,0
+elapsed_seconds,seconds to submission or timeout,override minus automatic,12,74.0115,115.19507001406551,55.583,14.176250000000003,142.84425000000002,-97.254,339.101
+final_large_choice_rate,per-participant checkpoint proportion,override minus automatic,11,0.2878787878787879,0.5765843346376096,0.41666666666666663,0.0,0.75,-1.0,0.75
+initial_choice_change_rate,per-participant checkpoint proportion,override minus automatic,0,\N,\N,\N,\N,\N,\N,\N
+mean_decision_total_seconds,seconds; participant mean across known choices,override minus automatic,0,\N,\N,\N,\N,\N,\N,\N
+mean_initial_choice_seconds,seconds; participant mean across known choices,override minus automatic,0,\N,\N,\N,\N,\N,\N,\N
+mean_post_recommendation_seconds,seconds; participant mean across known choices,override minus automatic,0,\N,\N,\N,\N,\N,\N,\N
+oracle_preferred_choice_agreement,per-participant proportion; neither excluded,override minus automatic,11,-0.2878787878787879,0.5765843346376096,-0.4166666666666667,-0.75,0.0,-0.75,1
+override_recommendation_rate,per-participant checkpoint proportion,override minus automatic,0,\N,\N,\N,\N,\N,\N,\N
+participant_completion_tokens,tokens,override minus automatic,12,295.4166666666667,544.0913122451102,427.5,0.0,648.75,-905.0,904.0
+participant_failed_calls,calls,override minus automatic,12,0,0.0,0.0,0.0,0.0,0,0
+participant_large_model_calls,calls,override minus automatic,12,1.3333333333333333,5.482755334738735,2.0,-1.0,5.25,-9,9
+participant_model_calls,"calls, including failed or unshown calls",override minus automatic,12,0.8333333333333334,4.529365464957704,1.0,-0.5,4.25,-9,8
+participant_prompt_tokens,tokens,override minus automatic,12,3775.0833333333335,15986.232858069603,7769.0,-260.75,16860.25,-33120.0,20008.0
+submitted_elapsed_seconds,seconds; submitted tasks only,override minus automatic,12,74.0115,115.19507001406551,55.583,14.176250000000003,142.84425000000002,-97.254,339.101
+timed_out,proportion of ended tasks,override minus automatic,12,0,0.0,0.0,0.0,0.0,0,0
+workload:provisional-adapted-nasa-tlx-5-v2,"versioned workload score, 0-100",override minus automatic,12,3.1250000000000004,6.677311577198558,4.166666666666667,0.0,8.333333333333334,-12.499999999999998,12.5

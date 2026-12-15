@@ -1,0 +1,75 @@
+﻿session_id,task_id,category,position,item_id,item_name,catalog_price_cents,participant_id,sequence_id,development,practice,excluded_from_results
+46857120f0937953dd5a44a1f22b7ebd,task-1,venue,0,B-venue-07,Anchor Hall,42000,P01,2,0,0,0
+46857120f0937953dd5a44a1f22b7ebd,task-1,catering,0,B-food-07,Anchor Table,54000,P01,2,0,0,0
+46857120f0937953dd5a44a1f22b7ebd,task-1,supplies,0,B-supplies-11,Starfish Desk Set,8500,P01,2,0,0,0
+46857120f0937953dd5a44a1f22b7ebd,task-2,venue,0,A-venue-15,Oakmont Loft,31500,P01,2,0,0,0
+46857120f0937953dd5a44a1f22b7ebd,task-2,catering,0,A-food-07,Summit Table,34000,P01,2,0,0,0
+46857120f0937953dd5a44a1f22b7ebd,task-2,supplies,0,A-supplies-11,Brookside Desk Set,8500,P01,2,0,0,0
+977c8485c3813eb031033dae0b0802a0,task-1,venue,0,B-venue-07,Anchor Hall,42000,P02,2,0,0,0
+977c8485c3813eb031033dae0b0802a0,task-1,catering,0,B-food-07,Anchor Table,54000,P02,2,0,0,0
+977c8485c3813eb031033dae0b0802a0,task-1,supplies,0,B-supplies-11,Starfish Desk Set,8500,P02,2,0,0,0
+977c8485c3813eb031033dae0b0802a0,task-2,venue,0,A-venue-economy,Aspen Community Hall,25000,P02,2,0,0,0
+977c8485c3813eb031033dae0b0802a0,task-2,catering,0,A-food-07,Summit Table,34000,P02,2,0,0,0
+977c8485c3813eb031033dae0b0802a0,task-2,supplies,0,A-supplies-11,Brookside Desk Set,8500,P02,2,0,0,0
+2c63e25e798bbc5d250c45e205e1baeb,task-1,venue,0,A-venue-07,Summit Hall,22000,P03,1,0,0,0
+2c63e25e798bbc5d250c45e205e1baeb,task-1,catering,0,A-food-07,Summit Table,34000,P03,1,0,0,0
+2c63e25e798bbc5d250c45e205e1baeb,task-1,supplies,0,A-supplies-11,Brookside Desk Set,8500,P03,1,0,0,0
+2c63e25e798bbc5d250c45e205e1baeb,task-2,venue,0,B-venue-07,Anchor Hall,42000,P03,1,0,0,0
+2c63e25e798bbc5d250c45e205e1baeb,task-2,catering,0,B-food-07,Anchor Table,54000,P03,1,0,0,0
+2c63e25e798bbc5d250c45e205e1baeb,task-2,supplies,0,B-supplies-11,Starfish Desk Set,8500,P03,1,0,0,0
+68a6e4f40030cac2c3029f683db8b9a4,task-1,venue,0,B-venue-07,Anchor Hall,42000,P04,2,0,0,0
+68a6e4f40030cac2c3029f683db8b9a4,task-1,catering,0,B-food-07,Anchor Table,54000,P04,2,0,0,0
+68a6e4f40030cac2c3029f683db8b9a4,task-1,supplies,0,B-supplies-cost,Celebration Plus,40000,P04,2,0,0,0
+68a6e4f40030cac2c3029f683db8b9a4,task-2,venue,0,A-venue-economy,Aspen Community Hall,25000,P04,2,0,0,0
+68a6e4f40030cac2c3029f683db8b9a4,task-2,catering,0,A-food-economy,Fieldstone Lunches,35000,P04,2,0,0,0
+68a6e4f40030cac2c3029f683db8b9a4,task-2,supplies,0,A-supplies-cost,Workshop Plus,40000,P04,2,0,0,0
+73523e608b1679e60d79ebdee7471951,task-1,venue,0,A-venue-10,Ridgeview Pavilion,42000,P05,1,0,0,0
+73523e608b1679e60d79ebdee7471951,task-1,catering,0,A-food-07,Summit Table,34000,P05,1,0,0,0
+73523e608b1679e60d79ebdee7471951,task-1,supplies,0,A-supplies-good,Workshop Essentials,10000,P05,1,0,0,0
+73523e608b1679e60d79ebdee7471951,task-2,venue,0,B-venue-07,Anchor Hall,42000,P05,1,0,0,0
+73523e608b1679e60d79ebdee7471951,task-2,catering,0,B-food-07,Anchor Table,54000,P05,1,0,0,0
+73523e608b1679e60d79ebdee7471951,task-2,supplies,0,B-supplies-11,Starfish Desk Set,8500,P05,1,0,0,0
+1a1751f6c8084d26b0024ad101d6e2e5,task-1,venue,0,A-venue-15,Oakmont Loft,31500,P06,3,0,0,0
+1a1751f6c8084d26b0024ad101d6e2e5,task-1,catering,0,A-food-07,Summit Table,34000,P06,3,0,0,0
+1a1751f6c8084d26b0024ad101d6e2e5,task-1,supplies,0,A-supplies-07,Summit Welcome Set,12000,P06,3,0,0,0
+1a1751f6c8084d26b0024ad101d6e2e5,task-2,venue,0,B-venue-15,Compass Loft,51500,P06,3,0,0,0
+1a1751f6c8084d26b0024ad101d6e2e5,task-2,catering,0,B-food-11,Starfish Catering,74000,P06,3,0,0,0
+1a1751f6c8084d26b0024ad101d6e2e5,task-2,supplies,0,B-supplies-11,Starfish Desk Set,8500,P06,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,venue,0,A-venue-07,Summit Hall,22000,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,catering,0,A-food-07,Summit Table,34000,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-1,supplies,0,A-supplies-07,Summit Welcome Set,12000,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-2,venue,0,B-venue-07,Anchor Hall,42000,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-2,catering,0,B-food-07,Anchor Table,54000,P07,3,0,0,0
+21e106f4c051fc3a0dbb0a9391abfc99,task-2,supplies,0,B-supplies-07,Anchor Welcome Set,12000,P07,3,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-1,venue,0,B-venue-07,Anchor Hall,42000,P08,4,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-1,catering,0,B-food-07,Anchor Table,54000,P08,4,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-1,supplies,0,B-supplies-bundle,Celebration Host Bundle,25000,P08,4,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-2,venue,0,A-venue-07,Summit Hall,22000,P08,4,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-2,catering,0,A-food-07,Summit Table,34000,P08,4,0,0,0
+1ca763bdda6ca28759242857f8728e59,task-2,supplies,0,A-supplies-11,Brookside Desk Set,8500,P08,4,0,0,0
+e98d73d74d0d4f5ffcb328ecc6ac732e,task-1,venue,0,A-venue-15,Oakmont Loft,31500,P09,1,0,0,0
+e98d73d74d0d4f5ffcb328ecc6ac732e,task-1,catering,0,A-food-buffet,Grove Buffet,45000,P09,1,0,0,0
+e98d73d74d0d4f5ffcb328ecc6ac732e,task-1,supplies,0,A-supplies-15,Oakmont Event Kit,19000,P09,1,0,0,0
+e98d73d74d0d4f5ffcb328ecc6ac732e,task-2,venue,0,B-venue-07,Anchor Hall,42000,P09,1,0,0,0
+e98d73d74d0d4f5ffcb328ecc6ac732e,task-2,catering,0,B-food-15,Compass Bistro,56000,P09,1,0,0,0
+e98d73d74d0d4f5ffcb328ecc6ac732e,task-2,supplies,0,B-supplies-07,Anchor Welcome Set,12000,P09,1,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-1,venue,0,B-venue-15,Compass Loft,51500,P10,4,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-1,catering,0,B-food-11,Starfish Catering,74000,P10,4,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-1,supplies,0,B-supplies-10,Saltmarsh Host Pack,3500,P10,4,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-1,supplies,1,B-supplies-11,Starfish Desk Set,8500,P10,4,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-2,venue,0,A-venue-15,Oakmont Loft,31500,P10,4,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-2,catering,0,A-food-11,Brookside Catering,54000,P10,4,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-2,supplies,0,A-supplies-13,Hillcrest Welcome Set,2500,P10,4,0,0,0
+10c6af85981b69acffa2668a8af7ccaf,task-2,supplies,1,A-supplies-14,Westfield Essentials Box,6000,P10,4,0,0,0
+4b07a68a9a04961ebebdba898a33a282,task-1,venue,0,A-venue-15,Oakmont Loft,31500,P11,3,0,0,0
+4b07a68a9a04961ebebdba898a33a282,task-1,catering,0,A-food-buffet,Grove Buffet,45000,P11,3,0,0,0
+4b07a68a9a04961ebebdba898a33a282,task-1,supplies,0,A-supplies-15,Oakmont Event Kit,19000,P11,3,0,0,0
+4b07a68a9a04961ebebdba898a33a282,task-2,venue,0,B-venue-13,Seaglass Hall,65000,P11,3,0,0,0
+4b07a68a9a04961ebebdba898a33a282,task-2,catering,0,B-food-good,Coastline Catering,60000,P11,3,0,0,0
+4b07a68a9a04961ebebdba898a33a282,task-2,supplies,0,B-supplies-07,Anchor Welcome Set,12000,P11,3,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,venue,0,B-venue-07,Anchor Hall,42000,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,catering,0,B-food-07,Anchor Table,54000,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-1,supplies,0,B-supplies-07,Anchor Welcome Set,12000,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-2,venue,0,A-venue-07,Summit Hall,22000,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-2,catering,0,A-food-07,Summit Table,34000,P12,4,0,0,0
+6b250bb26d996343f8c6b61fdab741e6,task-2,supplies,0,A-supplies-11,Brookside Desk Set,8500,P12,4,0,0,0
