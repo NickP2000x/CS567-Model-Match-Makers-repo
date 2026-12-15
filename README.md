@@ -37,7 +37,7 @@ environment automatically; no manual activation is needed.
 | Backend packages | `backend/requirements.txt` (FastAPI, Uvicorn, Pydantic). The real router also needs `backend/requirements-routellm.txt` (`routellm` 0.2.0, PyTorch 2.14.1, transformers 5.19.0): a large download of several GB. |
 | Frontend packages | `frontend/package.json` (React, TypeScript, Vite), installed by setup with `npm ci`. |
 | Models (study configuration only) | [Ollama](https://ollama.com), running and signed in, with access to the cloud models `gpt-oss:20b-cloud` and `gpt-oss:120b-cloud`. An internet connection is needed for the cloud models and for the router's first download. |
-| Statistics | Python 3.10 or newer, standard library only. No extra packages. |
+| Statistics | Python 3.10 or newer. The analysis script uses only the standard library; the figure script also needs [Matplotlib](https://matplotlib.org) (`python3 -m pip install matplotlib`). |
 
 Mock mode, the default, needs only Git, Python and Node: no models, keys, or `.env`.
 
@@ -186,6 +186,19 @@ On `study-data/` (12 participants) the results match the paper: for example,
 median completion time 114.43 s Automatic vs 200.76 s Override, and median workload
 0.00 vs 6.25. See the [CSV analysis guide](docs/backend/csv-analysis.md) for inclusion
 rules, missing-data handling and limitations.
+
+**Figures.** [`paper-figures/plot_results.py`](paper-figures/plot_results.py) draws the
+paper's two figures (`task-outcomes-final.png` and `routing-and-oracle-final.png`)
+from `condition_summary.csv`. It needs Matplotlib:
+
+```bash
+python3 -m pip install matplotlib
+python3 paper-figures/plot_results.py --input analysis-results
+```
+
+The PNGs are written to `paper-figures/` by default; add `--output /absolute/path` to
+put them elsewhere, or point `--input` at a new `analysis-<timestamp>/` folder to plot
+your own run.
 
 ## Manual commands (without helper scripts)
 
