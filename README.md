@@ -422,6 +422,28 @@ for component boundaries.
 - **The shell scripts do not run in native Windows PowerShell.** Use the Python
   commands in [RUNNING.md](RUNNING.md) there.
 
+## Use of AI in the code
+
+We used Claude (Anthropic), mainly through Claude Code, to build, debug and improve
+this system:
+
+- **Frontend:** generated the first version (minimum viable product) of the React and
+  TypeScript participant interface, and later helped add features such as the agent
+  activity indicator, the Back to Task button and workspace changes.
+- **Backend:** helped write the FastAPI backend: the API contract, the study flow and
+  SQLite records, the connection between frontend and backend, the real model
+  clients and planning agent, the RouteLLM router, and the offline oracle and records
+  summary.
+- **Debugging and improvements:** helped find and fix problems found in testing and
+  the pilot, such as making the agent handle gpt-oss replies through Ollama, and
+  helped improve the study by expanding the catalogs, adding the fifth and sixth
+  constraints and adding study mode to `run.sh`.
+- **Tests and documentation:** helped write backend and frontend tests and the setup
+  and verification documents.
+
+Commits that Claude helped write carry a `Co-Authored-By: Claude` line. We reviewed and
+tested all AI-generated code before using it in the study.
+
 ## Research references
 
 - Checkpoint 2 methodology video: https://youtu.be/mGcKdjsUJu4
