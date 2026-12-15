@@ -143,7 +143,8 @@ python3 scripts/analyze_csv.py --input study-data
 ```
 
 Results go to `backend/data/analysis/analysis-<timestamp>/` (ignored by Git); add
-`--output /absolute/path` to put them elsewhere.
+`--output /absolute/path` to put them elsewhere. The outputs of the run used in the
+paper are committed in [`analysis-results/`](analysis-results/) for comparison.
 
 **From a study database.** To rebuild the export yourself, for example after running
 new sessions:
