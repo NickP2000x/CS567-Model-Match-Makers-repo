@@ -24,7 +24,22 @@ macOS. Install **Python 3.12** and Git first. The scripts select the backend vir
 environment automatically; no manual activation is needed.
 
 [Shell quickstart](#1-set-up-once) · [Manual commands](#manual-commands-without-helper-scripts) ·
-[Data and output locations](#where-your-data-and-reports-are-saved)
+[Data and output locations](#where-your-data-and-reports-are-saved) ·
+[Reproduce the paper's results](#5-reproduce-the-papers-results) · [Known problems](#known-problems)
+
+### Requirements
+
+| Need | Details |
+|---|---|
+| Operating system | WSL2 Ubuntu, native Linux, or macOS. Native Windows works with the Python commands in [RUNNING.md](RUNNING.md). |
+| Hardware | One ordinary laptop or desktop. No GPU, headset, or sensors. The study ran on one researcher-provided laptop in a browser. |
+| Languages and tools | Git, **Python 3.12**, and **Node 24.14.0** with npm (`scripts/setup.sh` can prepare a project-local Node). tmux is optional. |
+| Backend packages | `backend/requirements.txt` (FastAPI, Uvicorn, Pydantic). The real router also needs `backend/requirements-routellm.txt` (`routellm` 0.2.0, PyTorch 2.14.1, transformers 5.19.0): a large download of several GB. |
+| Frontend packages | `frontend/package.json` (React, TypeScript, Vite), installed by setup with `npm ci`. |
+| Models (study configuration only) | [Ollama](https://ollama.com), running and signed in, with access to the cloud models `gpt-oss:20b-cloud` and `gpt-oss:120b-cloud`. An internet connection is needed for the cloud models and for the router's first download. |
+| Statistics | Python 3.10 or newer, standard library only. No extra packages. |
+
+Mock mode, the default, needs only Git, Python and Node: no models, keys, or `.env`.
 
 ### 1. Set up once
 
@@ -50,6 +65,31 @@ either pane stops both servers. To stop from another terminal:
 ```bash
 bash scripts/stop.sh
 ```
+
+#### Experiment mode: the configuration used in the study
+
+Copy `backend/.env.example` to `backend/.env` and set:
+
+```bash
+MODEL_MODE=real
+SMALL_MODEL=ollama:gpt-oss:20b-cloud
+LARGE_MODEL=ollama:gpt-oss:120b-cloud
+ROUTER_MODE=routellm
+ROUTELLM_ROUTER=bert
+ROUTER_THRESHOLD=0.515
+```
+
+Check that both models answer, then start the participant build:
+
+```bash
+cd backend && .venv/bin/python -m app.smoke_models && cd ..
+bash scripts/run.sh --study
+```
+
+Open **http://localhost:4173**. Study mode hides the development controls, turns off
+auto-reload, and assigns each new session to one of the four counterbalanced
+sequences. The first start downloads the RouteLLM BERT checkpoint from Hugging Face.
+Records are saved to `backend/data/model-matchmakers.sqlite3`.
 
 ### 3. Check and run calibration
 
@@ -87,13 +127,51 @@ See [RUNNING.md](RUNNING.md) for detailed startup/native Windows instructions an
 and CSV formats. These shell scripts target WSL/Linux/macOS; native PowerShell can
 use the documented Python commands directly.
 
-### 5. Analyze exported data locally
+### 5. Reproduce the paper's results
 
-For local descriptive analysis after collection, run
-`python3 scripts/analyze_csv.py --input "/path/to/export-folder" --output "/path/to/private-results"`.
-This creates condition summaries, paired differences, data-quality checks and LaTeX
-tables without loading the app or calling models. See the
-[CSV analysis guide](docs/backend/csv-analysis.md) for inclusion rules and limitations.
+**Software:** Python 3.10 or newer. The analysis script uses only the standard
+library, so nothing needs to be installed, and it does not start the app or call models.
+
+The paper's analysis is descriptive (medians, IQRs, counts and paired
+Override-minus-Automatic differences); no hypothesis tests were run. To reproduce it:
+
+1. **Run the offline oracle** (only when starting from a database that has no oracle
+   results yet; it calls both models in experiment mode). From `backend/`:
+
+   ```bash
+   .venv/bin/python -m app.oracle
+   ```
+
+2. **Export the database to CSV**, leaving out development sessions:
+
+   ```bash
+   bash scripts/export-csv.sh --study-only --database /absolute/path/to/study.sqlite3
+   ```
+
+3. **Run the analysis** on that one export folder (the folder that contains
+   `sessions.csv` and `tasks.csv`):
+
+   ```bash
+   python3 scripts/analyze_csv.py \
+     --input "/absolute/path/to/export-folder" \
+     --output "/absolute/path/to/analysis-results"
+   ```
+
+Each run writes a new `analysis-<timestamp>/` folder:
+
+| Output | Used in the paper for |
+|---|---|
+| `condition_summary.csv` | Medians and IQRs by condition: completion time, adapted NASA-TLX workload, large-model choice rate, oracle agreement, model calls and tokens |
+| `paired_comparisons.csv` | Override-minus-Automatic differences per participant |
+| `routing_summary.csv` | Checkpoint counts: 48 Automatic and 22 committed Override checkpoints, choice changes (3/22), departures from the router (7/22), oracle agreement (32/48, 10/22) |
+| `paper_tables.tex` | LaTeX versions of the results tables |
+| `results_summary.md` | All results in text form, with the analysis method |
+| `data_quality_report.json` | Included sessions, sequence balance, settings and source-file hashes |
+
+On the final study export (12 participants) the results match the paper: for example,
+median completion time 114.43 s Automatic vs 200.76 s Override, and median workload
+0.00 vs 6.25. See the [CSV analysis guide](docs/backend/csv-analysis.md) for inclusion
+rules, missing-data handling and limitations.
 
 ## Manual commands (without helper scripts)
 
@@ -332,6 +410,28 @@ explicit synthetic dry run; real model calls require separate opt-in.
 See [Project structure](docs/project-structure.md) and the
 [experiment service contract draft](docs/experiment-service-contract.md)
 for component boundaries.
+
+## Known problems
+
+- **Override checkpoints can be skipped.** The workspace moves to the next checkpoint
+  only when the current stage is complete *and* a model has been committed for it, and
+  the plan can be submitted at any time. In Override, participants who added the
+  remaining items before committing a model stayed on that checkpoint and submitted
+  from there: 32 Override checkpoints were reached, but only 22 had a committed choice.
+  One participant reported that the app did not move on automatically after catering.
+- **No fallback for model or router errors.** If Ollama, a cloud model, or the router
+  fails, the request returns `502 PROVIDER_ERROR` and the participant has to retry.
+  Experiment mode depends on Ollama's cloud service being available.
+- **Slow first start in experiment mode.** The RouteLLM install is several GB, and the
+  router downloads its checkpoint from Hugging Face the first time it starts.
+- **Agent replies are hard to read.** Participants said the replies were cluttered or
+  confusingly formatted, and that the chat box was too small.
+- **Refresh in mock mode restarts the demonstration.** With the backend connected, a
+  refresh resumes the session instead.
+- **Exports include test sessions by default.** Use `--study-only` when exporting;
+  the analysis script also leaves out development sessions unless told otherwise.
+- **The shell scripts do not run in native Windows PowerShell.** Use the Python
+  commands in [RUNNING.md](RUNNING.md) there.
 
 ## Research references
 
