@@ -448,27 +448,12 @@ for component boundaries.
 
 ## Use of AI in the code
 
-Nick Pettit and Kushal Reddy Alimineti designed and wrote this system. We used
-Claude (Anthropic), mainly through Claude Code, as a coding assistant to help clean
-up, debug and enhance our code:
-
-- **Frontend:** Claude produced an early draft of the React and TypeScript
-  participant interface, which we reworked and built on. It also helped polish
-  features such as the agent activity indicator, the Back to Task button and
-  workspace changes.
-- **Backend:** helped clean up and extend our FastAPI backend, including the API
-  contract, the study flow and SQLite records, the connection between frontend and
-  backend, the model clients and planning agent, the RouteLLM router, and the
-  offline oracle and records summary.
-- **Debugging:** helped find and fix problems from testing and the pilot, such as
-  making the agent handle gpt-oss replies through Ollama.
-- **Enhancements:** helped expand the catalogs, add the fifth and sixth constraints,
-  and add study mode to `run.sh`.
-- **Tests and documentation:** helped write backend and frontend tests and the setup
-  and verification documents.
-
-Commits that Claude helped with carry a `Co-Authored-By: Claude` line. We reviewed
-and tested all AI-assisted code before using it in the study.
+We used AI tools, including Claude, to build the minimum viable product of the
+experiment's user interface, improve grammar and clarity, help locate related work,
+identify weaknesses in our drafts, and help draft the Limitations and Future Work
+sections. We reviewed and tested all AI-generated code, reviewed and revised all
+AI-assisted text, and checked every citation and reported value against our study
+data and the original sources.
 
 ## Research references
 
